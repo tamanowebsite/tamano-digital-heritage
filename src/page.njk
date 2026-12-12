@@ -1,0 +1,26 @@
+---
+layout: base.njk
+pagination:
+  data: pages
+  size: 1
+  alias: item
+permalink: "{{ item.url }}/index.html"
+eleventyComputed:
+  title: "{{ item.title }}"
+---
+
+<section class="legacy-section">
+  <div class="container">
+    <p class="section-label">ASHARY TAMANO DIGITAL HERITAGE</p>
+    <h2>{{ item.heading }}</h2>
+    <p>{{ item.description }}</p>
+  </div>
+</section>
+
+<section class="intro-section container">
+  <h2>{{ item.title }}</h2>
+  <p>{{ item.content }}</p>
+  <p style="margin-top:25px;">
+    This section is being developed as part of our ongoing family digital heritage project.
+  </p>
+</section>
